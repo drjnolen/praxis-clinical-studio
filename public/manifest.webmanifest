@@ -1,0 +1,26 @@
+{
+  "name": "Praxis — Clinical Mastery Studio",
+  "short_name": "Praxis",
+  "description": "Interactive, postdoctoral-depth clinical mastery studio for child, adolescent, and young-adult psychologists.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F8F5EF",
+  "theme_color": "#2B5D4E",
+  "categories": ["education", "medical", "productivity"],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
